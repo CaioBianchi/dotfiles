@@ -50,6 +50,17 @@ abbr -a bup "brew update && brew upgrade"
 abbr -a bubo "brew update && brew bundle --global"
 abbr -a bci "brew cleanup --prune=all"
 
+# Mise aliases
+abbr -a mi 'mise'
+abbr -a miu 'mise use'
+abbr -a mig 'mise use --global'
+abbr -a mii 'mise install'
+abbr -a mil 'mise ls'
+abbr -a mir 'mise run'
+abbr -a mit 'mise tasks'
+abbr -a mup "mise up"
+
+
 # Process / system
 abbr -a ps procs
 
