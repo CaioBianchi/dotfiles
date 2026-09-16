@@ -1,9 +1,10 @@
 [tools]
 1password-cli = "latest"
-aube = "latest"
 bat = "latest"
 bat-extras = "latest"
+codex = "latest"
 delta = "latest"
+duckdb = "latest"
 fastfetch = "latest"
 fzf = "latest"
 gh = "latest"
@@ -18,6 +19,7 @@ node = "latest"
 "npm:typescript" = "latest"
 opencode = "latest"
 pi = "latest"
+pkl = "latest"
 ripgrep = "latest"
 ruby = "latest"
 rust = "latest"
@@ -25,3 +27,7 @@ tmux = "latest"
 tree-sitter = "latest"
 zellij = "latest"
 zoxide = "latest"
+
+[settings]
+auto_update = true
+minimum_release_age = "0s"
