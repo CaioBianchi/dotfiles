@@ -1,0 +1,8 @@
+{
+  "trustedtaps": [
+    "abue-ammar/tinycast"
+  ],
+  "trustedcasks": [
+    "abue-ammar/tinycast/tinycast"
+  ]
+}
