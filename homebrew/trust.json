@@ -1,8 +1,20 @@
 {
   "trustedtaps": [
-    "abue-ammar/tinycast"
+    "abue-ammar/tinycast",
+    "cloudflare/cloudflare",
+    "docker/tap"
   ],
   "trustedcasks": [
-    "abue-ammar/tinycast/tinycast"
+    "abue-ammar/tinycast/tinycast",
+    "docker/tap/sbx"
+  ],
+  "trustedformulae": [
+    "antoniorodr/memo/memo",
+    "ivankovic/omnidiff/omnidiff",
+    "openclaw/tap/peekaboo",
+    "openclaw/tap/wacli",
+    "steipete/tap/imsg",
+    "steipete/tap/peekaboo",
+    "steipete/tap/remindctl"
   ]
 }

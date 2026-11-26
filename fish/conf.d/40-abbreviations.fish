@@ -51,7 +51,7 @@ abbr -a bubo "brew update && brew bundle --global"
 abbr -a bci "brew cleanup --prune=all"
 
 # Mise aliases
-abbr -a mi 'mise'
+abbr -a mi mise
 abbr -a miu 'mise use'
 abbr -a mig 'mise use --global'
 abbr -a mii 'mise install'
@@ -60,15 +60,5 @@ abbr -a mir 'mise run'
 abbr -a mit 'mise tasks'
 abbr -a mup "mise up"
 
-
 # Process / system
 abbr -a ps procs
-
-# Quick tmux
-abbr -a t "tmux attach || tmux new -s Work"
-abbr -a ta "tmux attach"
-abbr -a tn "tmux new-session"
-abbr -a tl "tmux list-sessions"
-
-# AI
-abbr -a oc opencode

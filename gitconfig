@@ -35,7 +35,6 @@
   editor = nvim
   excludesfile = ~/.gitignore
   fsmonitor = true
-  ; pager = delta
   pager = hunk pager
   safecrlf = warn
   untrackedCache = true
@@ -49,6 +48,8 @@
   algorithm = histogram
   colorMoved = plain
   mnemonicPrefix = true
+	tool = omnidiff
+	external = /opt/homebrew/bin/omnidiff
 
 [fetch]
   prune = true
